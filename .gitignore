@@ -41,3 +41,5 @@ Desktop.ini
 ## 커밋되지 않도록 규칙은 당분간 같이 둔다.
 /ecopack.Api/wwwroot/uploads/
 /ecopack.Api/App_Data/
+빌드과정.pptx
+db/dump-ecopackdb-202612011051.sql

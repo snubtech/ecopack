@@ -251,11 +251,19 @@ html, body {
 .assistant-head-title {
     display: flex;
     align-items: center;
-    gap: 0.4rem;
-    font-size: 0.88rem;
+    gap: 0.8rem;
+    font-size: 1rem;
     font-weight: 600;
     color: #111827;
 }
+/* 새로 추가할 캐릭터 이미지 스타일 */
+.assistant-character-img {
+    width: 64px; /* 헤더 크기에 맞게 20px ~ 24px 사이로 조절해보세요 */
+    height: 64px;
+    object-fit: contain;
+    border-radius: 50%; /* 동그랗게 원하시면 유지, 사각형이면 이 줄 삭제 */
+}
+
 
 /* 살아 있음을 알리는 작은 점 */
 .assistant-dot {

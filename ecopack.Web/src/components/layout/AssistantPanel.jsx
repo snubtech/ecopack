@@ -26,6 +26,7 @@
  * ==============================================================================
  */
 import { useCallback, useEffect, useRef, useState } from 'react';
+ import packCharImage from "../../assets/packchar1.png";
 import { assistantSuggestions } from '../../config/navigation';
 import { useAuth } from '../../context/AuthProvider';
 import { renderMarkdown } from '../../utils/simpleMarkdown';
@@ -236,6 +237,12 @@ export default function AssistantPanel({ currentMenu, projectInfo }) {
             {/* ── 머리말: 대화 상태와 지난 대화 버튼 ── */}
             <div className="assistant-head">
                 <div className="assistant-head-title">
+                    {/* 2. AI 캐릭터 이미지 추가 */}
+                   {  <img
+                        src={packCharImage}
+                        alt="PackageView AI 캐릭터"
+                        className="assistant-character-img"
+                    /> }
                     <span className="assistant-dot" aria-hidden="true" />
                     PackageView AI
                 </div>
